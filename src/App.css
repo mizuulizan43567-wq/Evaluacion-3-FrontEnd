@@ -1,0 +1,22 @@
+/* Colores personalizados INACAP */
+.bg-magenta {
+  background-color: #d10074 !important;
+}
+
+.btn-magenta {
+  background-color: #d10074 !important;
+  color: white !important;
+  border: none;
+}
+
+.btn-magenta:hover {
+  background-color: #a00058 !important;
+}
+
+.text-yellow {
+  color: #ffcc00 !important;
+}
+
+.border-magenta {
+  border-color: #d10074 !important;
+}
